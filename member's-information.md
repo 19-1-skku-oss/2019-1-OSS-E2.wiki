@@ -1,21 +1,21 @@
-팀명 : E2
+The team name : E2 (2019-1-OSS-E2)
 
-이름 (팀장) : 박동찬
-학번 : 2018311110
-이메일 : tajanboy0359@naver.com
-Github ID : ParkDongChan
+박동찬 Park Dongchan (Team leader) 
+- student ID : 2018311110
+- E-mail : tajanboy0359@naver.com
+- Role : Overall project management, writing the code of project and code review of E2 team
 
-이름 (팀원) : 조민규
-학번 : 2018311977
-이메일 : swiftjo99@naver.com
-Github ID : redjo99
+조민규 Jo Mingyu
+- student ID : 2018311977
+- E-mail : redjo99@naver.com
+- Role : Code editing of Data Structure folder & Add new algorithm for sorting
 
-이름 (팀원) : 이정우
-학번 : 2018314938
-이메일 : ljwoo98@naver.com
-Github ID : jeongwoo25
+이정우 Lee Jeongwoo
+- student ID : 2018314938
+- E-mail : ljwoo98@naver.com
+- Role : Code editing of Sorting folder & Add new algorithm for sorting
 
-이름 (팀원) : 이지우
-학번 : 2018314894
-이메일 : dbjwl@naver.com
-Github ID : JW25
+이지우 Lee Jiwoo
+- student ID : 2018314894
+- E-mail : dbjwlee@gmail.com
+- Role : Code editing of the other folders & Wiki tab management
