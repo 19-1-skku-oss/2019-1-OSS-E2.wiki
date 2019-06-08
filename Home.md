@@ -8,3 +8,4 @@ We expect our project very energetic!
 Thank you!
 
 ### The details are as follows
+https://github.com/19-1-skku-oss/2019-1-OSS-E2/wiki/member's-information
