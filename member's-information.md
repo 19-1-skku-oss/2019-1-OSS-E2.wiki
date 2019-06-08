@@ -1,6 +1,6 @@
 The team name : E2 (2019-1-OSS-E2)
 
-박동찬 Park Dongchan 'ParkDongChan' (Team leader) 
+박동찬 Park Dongchan `ParkDongChan` (Team leader) 
 - student ID : 2018311110
 - E-mail : tajanboy0359@naver.com
 - Role : Overall project management, writing the code of project and code review of E2 team
