@@ -9,3 +9,4 @@ Thank you!
 
 ### The details are as follows
 - [member's information](https://github.com/19-1-skku-oss/2019-1-OSS-E2/wiki/member's-information)
+- [Individual activities by period](https://github.com/19-1-skku-oss/2019-1-OSS-E2/wiki/Individual-activities-by-period)
