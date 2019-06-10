@@ -28,22 +28,16 @@
 - updated [SelectionSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/84017314a23e82b9ef00d8aa3e2eee8386761e36)
 - updated [Decimal_to_binary](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/fa62a7c5221d332a5912baf78aa98870e9f0df12)
 - updated [QuickSort_DoubleLinkedList](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/82c77fd011fe68ecc0f9f1cb4d0827ab11d574ae)
-- updated README
 - updated [MergeSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e738706894a9fa358cd21f77b78954b425fc9f65)
 - updated [SingleLinkedList_Operations](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/13f52e9ff0c29b6283d9693f8bc614e5612745b4)
 - updated [Mean](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/bd9035ab135bb48fbd1a89e6862bad38c75605e5)
-- updated README
 - updated [Variance](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/70a691f2d9ea5b64ce98c361256818315df1a19a)
-- updated README
 - updated [Median](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/bc5160b5f14e22e265efcf81868c8b2f8c334fae)
 - updated [LinearSearch](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1ac1869485b15424ff66cf992cd1cb3e112cd587)
 - updated [Binarys](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/db1b6af2f9d826ae0d79b91e024746143182a53a)
 - updated [Recursive_traversals](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/94dc5e3f923dd5f1794ec6caeb1ab6473aa094e4)
-- updated README
 - updated [BFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d7b8af2a0c6f7f0f64abd5a647894d313f506a77)
 - updated [DFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/707d5bb9ea628275f362095c99b669c6d388c3d7)
-- updated README
-- updated README
 
  **이지우(Lee Jiwoo)** `LJW25`
 
