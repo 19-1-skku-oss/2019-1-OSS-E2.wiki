@@ -6,7 +6,7 @@
 - Wrote some parts of readme of whole project
 
 **박동찬(Park DongChan)** `ParkDongChan`  
-Set theme jekyll-theme-cayman 
+- Set theme jekyll-theme-cayman 
 '[Set theme](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/ee02df6f3616dc49a1d5ccbf4e62e613a810e097)'
 
 
