@@ -48,7 +48,7 @@
 ## 2019, May 28 ~ June 3
 ### 2019, May 28
 **조민규(Jo Mingyu)** `redjo99`
-- Re-uploaded radix sorting code using master branch, but not using Git Bash [radix sorting 1.0.1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/73975b1eda5d56031be69deccabcd840e48ec858)
+- Re-uploaded radix sorting code using master branch, but not using Git Bash '[radix sorting 1.0.1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/73975b1eda5d56031be69deccabcd840e48ec858)'
 
 **박동찬(Park DongChan)** `ParkDongChan`
 
