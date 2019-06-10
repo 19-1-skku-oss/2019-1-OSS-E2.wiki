@@ -7,7 +7,7 @@
 
 **박동찬(Park DongChan)** `ParkDongChan`  
 - Set theme jekyll-theme-cayman 
-'[Set theme](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/ee02df6f3616dc49a1d5ccbf4e62e613a810e097)'
+'[Set theme jekyll-theme-cayman](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/ee02df6f3616dc49a1d5ccbf4e62e613a810e097)'
 
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
