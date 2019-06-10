@@ -136,6 +136,7 @@
 **박동찬(Park DongChan)** `ParkDongChan`
 - Create LICENSE '[Create LICENSE](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8c54b1f89a843fbdeee4c92e84441b2de8d6180a)'
 - Create UnionFind.c '[Create UnionFind.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1e82d5a33f72303e9af5fe0a64e77abb8d153be1)'
+- Pull-request to original Open Source Algorithms/c '[Pull-request on Algorithms/c](https://github.com/TheAlgorithms/C/pull/232)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
@@ -215,6 +216,8 @@
 - Completed main algorithms
 
 **박동찬(Park DongChan)** `ParkDongChan`
+- Overview of this Project '[Overview of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/3)'
+- Progress of this Project '[Progress of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/2)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
