@@ -1,7 +1,7 @@
 ## 2019, May 7 ~ May 27
 ### 2019, May 7
-**조민규(Jo Mingyu)** `redjo99`
-- I make
+update README  **조민규(Jo Mingyu)** `redjo99`
+
 
 
 **박동찬(Park DongChan)** `ParkDongChan`
