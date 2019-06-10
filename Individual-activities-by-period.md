@@ -1,8 +1,9 @@
 ## 2019, May 7 ~ May 27
 ### 2019, May 7
-update README  **조민규(Jo Mingyu)** `redjo99`
-
-
+**조민규(Jo Mingyu)** `redjo99`
+- Found project named "TheAlgorithms/Java"
+- Helped select project to fork "TheAlgorithms"
+- Wrote some parts of readme of whole project
 
 **박동찬(Park DongChan)** `ParkDongChan`
 **이정우(Lee Jeongwoo)** `jeongwoo25`
