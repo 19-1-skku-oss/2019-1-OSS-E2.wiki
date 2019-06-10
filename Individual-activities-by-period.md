@@ -62,7 +62,7 @@
 ## 2019, June 4 ~ June 11
 ### 2019, June 3
 **박동찬(Park DongChan)** `ParkDongChan`
-- Update NtoM.c '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/eafba7ffdb8253278aedf3835e7803ecfd86732d)'
+- Update NtoM.c to see easily '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/eafba7ffdb8253278aedf3835e7803ecfd86732d)'
 - Create DynamicStack.c '[Create DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e415446a096b97cdf7e920f31e27c06e770df7a2)'
 
 **이정우(Lee Jeongwoo)** 'jeongwoo25'
@@ -74,15 +74,15 @@
 
 ### 2019, June 4
 **박동찬(Park DongChan)** `ParkDongChan`
-- Create DynamicQueue.c '[Create DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f6cc99bf4e951aea4e6fb9f4c66256a23dab14b6)'
-- Update hash.c '[Update hash.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7460aef89ecae7ce9eddddbc763aca02b861cd30)'
-- Update DynamicQueue.c '[Update DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/590f61590d96e2d5c25251f4fe97d851897c0b6c)'
+- Create basic DynamicQueue.c '[Create DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f6cc99bf4e951aea4e6fb9f4c66256a23dab14b6)'
+- Update hash.c to remove error '[Update hash.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7460aef89ecae7ce9eddddbc763aca02b861cd30)'
+- Update DynamicQueue.c to remove error '[Update DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/590f61590d96e2d5c25251f4fe97d851897c0b6c)'
 - Create UnderstandingHashTable.c '[Create UnderstandingHashTable.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8aa3b44a54b156265dd52560cae2c64a16f25ac4)'
-- Update hello_world.c '[Update Hello_world.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e6f8624a9851c6b6ee674ed73bd8537912af5a92)'
+- Update hello_world.c to see easily '[Update Hello_world.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e6f8624a9851c6b6ee674ed73bd8537912af5a92)'
 - Create PancakeSort.c '[Create PancakeSort.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/31f5ca112e04fd6cb18ea58a5f45569411e2ca05)'
-- Update binary_insertion_sort.c '[Update binary_insertion_sort.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/86d862680235f9074fe986ee22faf87c66641ec4)'
+- Update binary_insertion_sort.c to make delay time shortly '[Update binary_insertion_sort.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/86d862680235f9074fe986ee22faf87c66641ec4)'
 - Create MergeSortforLinkedLists.c '[Create MergeSortforLinkedLists.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/b87a4a29b4b16865e9a68a9d9d9a04a7913262ab)'
-- Update MergeSortforLinkedLists.c '[Update MergeSortforLinkedLists.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/507d06300b7e73812f7f6a1dbc9f4236cf3944f7)'
+- Update MergeSortforLinkedLists.c to see easily '[Update MergeSortforLinkedLists.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/507d06300b7e73812f7f6a1dbc9f4236cf3944f7)'
 
 **조민규(Jo Mingyu)** `redjo99`
 - Created bulls_and_cows('숫자야구' in Koran) codes '[bulls_and_cows 1.0.0](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/850531484538d4fa4a395a66f51baa02c0510719)'
@@ -102,7 +102,7 @@
 
 ### 2019, June 5
 **박동찬(Park DongChan)** `ParkDongChan`
-- Update Binary_Search.c '[Update Binary_Search.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/67348f1a780aeefa36d33bd9accd433c33d07547)'
+- Update Binary_Search.c to improve the main.c '[Update Binary_Search.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/67348f1a780aeefa36d33bd9accd433c33d07547)'
 - Create BFS.c '[Create BFS.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1419c708e9c46982b6aebef1344f98f8f1650ea5)'
 - Create DFS.c '[Create DFS.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/215f96f7b80578e82310e0b1352670504a4f03c3)'
 
@@ -124,9 +124,9 @@
 
 ### 2019, June 6
 **박동찬(Park DongChan)** `ParkDongChan`
-- Create LICENSE '[Create LICENSE](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8c54b1f89a843fbdeee4c92e84441b2de8d6180a)'
+- Create LICENSE to protect our codes '[Create LICENSE](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8c54b1f89a843fbdeee4c92e84441b2de8d6180a)'
 - Create UnionFind.c '[Create UnionFind.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1e82d5a33f72303e9af5fe0a64e77abb8d153be1)'
-- Pull-request to original Open Source Algorithms/c '[Pull-request on Algorithms/c](https://github.com/TheAlgorithms/C/pull/232)'
+- Pull-request to original Open Source Algorithms/c to check our codes are effective '[Pull-request on Algorithms/c](https://github.com/TheAlgorithms/C/pull/232)'
 
 **조민규(Jo Mingyu)** `redjo99`
 - Created 2nd solution for Problem 5 in ProjectEuler '[Problem5_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/c8474bf6a17e510fe9f4fdfa43523fb3384ab82f)'
@@ -201,8 +201,8 @@
 
 ### 2019, June 10
 **박동찬(Park DongChan)** `ParkDongChan`
-- Overview of this Project '[Overview of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/3)'
-- Progress of this Project '[Progress of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/2)'
+- Overview of this Project to get effective working '[Overview of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/3)'
+- Progress of this Project to get effective working '[Progress of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/2)'
 
 **조민규(Jo Mingyu)** `redjo99`
 - Updated 1st solution for Problem 7 in ProjectEuler
@@ -242,8 +242,8 @@
 - Create Rabin-Karp Algorithm '[Create Rabin-Karp Algorithm](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/95fa9de0a435c9a1c06b83469b82def0a656f055)'
 - Create FiniteAutomata '[Create FiniteAutomata](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8969e9507fa009036e8db4d0f48c805fd91d6c1f)'
 - Create FloydWarshall '[Create FloydWarshall](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8a3171ec8d395ef8c1d168ae228b0b03cdef918e)'
-- Update Floyd-Warshall.c '[Update Floyd-Warshall.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/acff132c018c66d411afd77dcb475f38e7bcf38e)'
-- Delete Floyd-Warshall.c '[Delete Floyd-Warshall.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/98c3ef7d85d973f0810f8161125f0583dde64dc4)'
+- Update Floyd-Warshall.c to see easily '[Update Floyd-Warshall.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/acff132c018c66d411afd77dcb475f38e7bcf38e)'
+- Delete Floyd-Warshall.c to get effective overview '[Delete Floyd-Warshall.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/98c3ef7d85d973f0810f8161125f0583dde64dc4)'
 - Create HamiltonianCycle '[Create HamiltonianCycle](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/437b143082d0a906b7de188017f6aab7d2cec56e)'
 - Create HuffmanCoding '[HuffmanCoding](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/53a59987bbad8e86546896f35b6838d5f2fea2b4)'
 
