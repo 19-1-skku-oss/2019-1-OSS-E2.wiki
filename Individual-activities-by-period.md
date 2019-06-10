@@ -57,6 +57,8 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Recopy our project from The Algorithm. '[copy project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/77221069a4d136217ccc8f20a74440fd3d0d8fbb)'
+- Add our team information and project explanation in main README.me.
 
 ### 2019, May 29
 **조민규(Jo Mingyu)** `redjo99`
@@ -67,12 +69,21 @@
 **조민규(Jo Mingyu)** `redjo99`
 - Updated radix sorting code to a 1.0.3 version
 - Solved ArrayIndexOutOfBounds problem by changing some values in for statement
+**이지우(Lee Jiwoo)** `LJW25`
+- Write code which convert number N base to M base. '[Create NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1431ce4963ee100c00291abd4f057b8df05c982b)'
+
+### 2019, May 31
+**이지우(Lee Jiwoo)** `LJW25`
+- Add main code in NtoM.c '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/41d89afdfa78b4ee51229c1a33a317ac6c475371)'
 
 ## 2019, June 4 ~ June 11
 ### 2019, June 3
 **박동찬(Park DongChan)** `ParkDongChan`
 - Update NtoM.c '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/eafba7ffdb8253278aedf3835e7803ecfd86732d)'
 - Create DynamicStack.c '[Create DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e415446a096b97cdf7e920f31e27c06e770df7a2)'
+**이지우(Lee Jiwoo)** `LJW25`
+- Edit some part of code to remove error. '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f534558f94b2cc16e6bfecbec47a36831d415a4c)'
+- Write basic double linked list code. '[Create Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1c90dbda7dc88abb7e2e1d54a5bbfca9d20bc75d)'
 
 ### 2019, June 4
 **조민규(Jo Mingyu)** `redjo99`
@@ -94,6 +105,10 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Add main code in Double_list.c '[Update Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/911269fcec980f1888f956d912bda70851825dc4)'
+- Write basic circular list code.'[Create Circular_List.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/04287acac5f9c3c1f6214ebfa63ceac12885d4a7)'
+- Add double linked list and circular list on index of data structure README.md.
+- Improve readability of Circular_list.c. '[Update Circular_List.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/5f952430cb823b208699359278981af38e5cd45a)'
 
 ### 2019, June 5
 **조민규(Jo Mingyu)** `redjo99`
@@ -108,6 +123,11 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Write function to find height in tree. '[Create Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cafa31e89d4cbf7205d558c6cd5038e7762bce9c)'  
+- Write basic create and delete graph code. '[Create baseGraph.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/132cc53533f6506c07ce9348f3dc829b6f00a293)'  
+- Write add node code for graph. '[Update baseGraph.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/22e92aa12e7264e90387bd0747405793652817ce)'  
+- Add NtoM and baseGraph in index of main README.md.
+
 
 ### 2019, June 6
 **조민규(Jo Mingyu)** `redjo99`
@@ -120,6 +140,10 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Write clear list code. '[Update Circular_List.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e5c3fd7a25e24ba3f637cc2f2d78b62170e6a873)'
+- Write print graph code.[Update baseGraph.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/2ba50523932c8232bbffc174f8f69ffacd3f42b2)'
+- Improve readability of baseGraph.c
+- Update index of README.md in data structure folder.
 
 ### 2019, June 7
 **조민규(Jo Mingyu)** `redjo99`
@@ -132,6 +156,8 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Add some condition to prevent error. '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cb55f1e7616d0e9376e19494fa86079981f7f726)'  
+- Improve readability in Find_height.c. '[Update Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0d0c505d05861c8de0b45df6732884cf63e37c33)'
 
 ### 2019, June 8
 **조민규(Jo Mingyu)** `redjo99`
@@ -148,6 +174,13 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Write threaded binary tree code. '[Create Threaded_binary_tree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cb52592f2fab0cdaf11b60bfdee45da0717cfb5a)'  
+- Delete some part of code in Double_list.c to prevent error. '[Update Doublr_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d426b94ec16fef5955aa93168b71aa0ea07cca17)'  
+- Write enqueue and dequeue function in DynamicQueue.c '[Update DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0c6d0a9db2212a9efb90a071bb72ca7223edb764)'
+- Add stdlib.h in DynamicStack.c '[Update DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/04dbe36300743b43ad52695308a11076b42a8f75)'
+- Write isEmpty function in queue.c '[Update queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0dad15dc72e09ad9960dfd1ea980d49d48741836)'
+- Edit some part of code in Find_height.c to prevent error. '[Update Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d0b7fb71336744a710e0d8ee9ec586de1b0fb70f)'
+
 
 ### 2019, June 9
 **조민규(Jo Mingyu)** `redjo99`
@@ -164,6 +197,7 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Write peek function in queue.c '[Update queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/70a36046131dbd1e7672778a2f6899fd15021671)'
 
 ### 2019, June 10
 **조민규(Jo Mingyu)** `redjo99`
@@ -185,6 +219,13 @@
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 
 **이지우(Lee Jiwoo)** `LJW25`
+- Write Left-leaning red black tree. '[Create Left-leaning red black tree](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/15d8c2a05574fc49b91521f48abaacb6d02f261a)'
+- Delete queue.c becasue of duplication. '[Delete queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d33fefc167e41ad4faad6c92721b5abcd28fde21)'
+- Delete stack.c because of duplication. '[Delete stack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7b4918a4ab15fa1bf68741ae6527a133d287412e)'
+- Write function that find max number and min number in array. '[Create Max_Min.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/91a7a391b0b6c42f10f79c0d261255eb57f5c0f2)'
+- Write code which can make hemisphere and print it. '[Create Hemisphere.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/72dd1249acb75e89726aabcdc9b1fb8bdc0b2218)'
+- Write code which can manage a employee list. '[Create Wildcard.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7d6368019cd65e2bdf921daadb6cffd41bce09a3)'
+- Add data file for Wildcard.c code. '[Create data.txt](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0c89f8a7e8194463932b077a83ad6bb53eb70505)'
 
 ### 2019, June 11
 **조민규(Jo Mingyu)** `redjo99`
