@@ -84,8 +84,10 @@
 **박동찬(Park DongChan)** `ParkDongChan`
 - Update NtoM.c '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/eafba7ffdb8253278aedf3835e7803ecfd86732d)'
 - Create DynamicStack.c '[Create DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e415446a096b97cdf7e920f31e27c06e770df7a2)'
+
 **이정우(Lee Jeongwoo)** 'jeongwoo25'
 - Reviewed '[Decimal_to_binary](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/fa62a7c5221d332a5912baf78aa98870e9f0df12)' and added the case of negative number.
+
 **이지우(Lee Jiwoo)** `LJW25`
 - Edit some part of code to remove error. '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f534558f94b2cc16e6bfecbec47a36831d415a4c)'
 - Write basic double linked list code. '[Create Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1c90dbda7dc88abb7e2e1d54a5bbfca9d20bc75d)'
