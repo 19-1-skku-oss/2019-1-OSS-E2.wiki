@@ -55,6 +55,7 @@
 **박동찬(Park DongChan)** `ParkDongChan`
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
+- Reviewed '[BubbleSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/967c8560e7606946ce390a29e10c7ff2fa2f24bc)', improved the efficiency and fixed the errors.
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Recopy our project from The Algorithm. '[copy project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/77221069a4d136217ccc8f20a74440fd3d0d8fbb)'
@@ -73,6 +74,8 @@
 - Write code which convert number N base to M base. '[Create NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1431ce4963ee100c00291abd4f057b8df05c982b)'
 
 ### 2019, May 31
+**이정우(LEE Jeongwoo)** 'jeongwoo25'
+- Reviewed '[SelectionSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/84017314a23e82b9ef00d8aa3e2eee8386761e36)', improved the readability, the efficiency, and fixed the allocation error.
 **이지우(Lee Jiwoo)** `LJW25`
 - Add main code in NtoM.c '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/41d89afdfa78b4ee51229c1a33a317ac6c475371)'
 
@@ -81,6 +84,8 @@
 **박동찬(Park DongChan)** `ParkDongChan`
 - Update NtoM.c '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/eafba7ffdb8253278aedf3835e7803ecfd86732d)'
 - Create DynamicStack.c '[Create DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e415446a096b97cdf7e920f31e27c06e770df7a2)'
+**이정우(Lee Jeongwoo)** 'jeongwoo25'
+- Reviewed '[Decimal_to_binary](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/fa62a7c5221d332a5912baf78aa98870e9f0df12)' and added the case of negative number.
 **이지우(Lee Jiwoo)** `LJW25`
 - Edit some part of code to remove error. '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f534558f94b2cc16e6bfecbec47a36831d415a4c)'
 - Write basic double linked list code. '[Create Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1c90dbda7dc88abb7e2e1d54a5bbfca9d20bc75d)'
@@ -90,7 +95,6 @@
 - Created bulls_and_cows('숫자야구' in Koran) codes '[bulls_and_cows 1.0.0](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/850531484538d4fa4a395a66f51baa02c0510719)'
 - Updated bulls_and_cows two times by changing function return type, changing initial variable value, respectively.
 - Created readme file in each project files for the first visitors
-
 **박동찬(Park DongChan)** `ParkDongChan`
 - Create DynamicQueue.c '[Create DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f6cc99bf4e951aea4e6fb9f4c66256a23dab14b6)'
 - Update hash.c '[Update hash.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7460aef89ecae7ce9eddddbc763aca02b861cd30)'
@@ -102,7 +106,10 @@
 - Create MergeSortforLinkedLists.c '[Create MergeSortforLinkedLists.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/b87a4a29b4b16865e9a68a9d9d9a04a7913262ab)'
 - Update MergeSortforLinkedLists.c '[Update MergeSortforLinkedLists.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/507d06300b7e73812f7f6a1dbc9f4236cf3944f7)'
 
-**이정우(Lee Jeongwoo)** `jeongwoo25`
+**이정우(Lee Jeongwoo)** 'jeongwoo25'
+- Reviewed '[QuickSort_DoubleLinkedList](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/82c77fd011fe68ecc0f9f1cb4d0827ab11d574ae)' and edit the code from C++ version to C version.
+- Created '[QuickSort_DoubleLinkedList](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/9ea659803122379f8f043217c442fe9afc502b88)'.c file in sorting folder.
+- Created '[QuickSort_SingleLinkedList](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/040c507e2482822607003bef8e8f408eaf73b4e9)'.c file in sorting folder.
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Add main code in Double_list.c '[Update Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/911269fcec980f1888f956d912bda70851825dc4)'
@@ -121,6 +128,10 @@
 - Create DFS.c '[Create DFS.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/215f96f7b80578e82310e0b1352670504a4f03c3)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
+- Reviewed '[MergeSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e738706894a9fa358cd21f77b78954b425fc9f65)' and improved the user interface and code readability.
+- Reviewed '[SingleLinkedList_Operations](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/13f52e9ff0c29b6283d9693f8bc614e5612745b4)', improved the output form and fixed the nullptr errors.
+- Reviewed '[Mean](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/bd9035ab135bb48fbd1a89e6862bad38c75605e5)', improved the correctness of the result and fixed the errors in swap process.
+- Created '[QuickSort_Iterative](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1240dc43035017b827be1c7dfb3277b18f811d71)'.c file in sorting folder.
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Write function to find height in tree. '[Create Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cafa31e89d4cbf7205d558c6cd5038e7762bce9c)'  
@@ -139,6 +150,11 @@
 - Pull-request to original Open Source Algorithms/c '[Pull-request on Algorithms/c](https://github.com/TheAlgorithms/C/pull/232)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
+- Reviewed '[Variance](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/70a691f2d9ea5b64ce98c361256818315df1a19a)', fixed some errors in swap process and improved the user interface.
+- Created '[GnomeSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/244861ac7531ecc8c16a87edc5efeca3b31943b4)'.c file in sorting folder.
+- Created '[InsertionSort_Recursive](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f6a0f1b98181d9deb8945b816f73025513aa4d96)'.c file in sorting folder.
+- Created '[BitonicSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/6f361dda1a089803f4f3824e8279f364995fcba5)'.c file in sorting folder.
+- Created '[TimSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/473553fa468b27bc0f22b3517fc5775cb4716ed2)'.c file in sorting folder.
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Write clear list code. '[Update Circular_List.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e5c3fd7a25e24ba3f637cc2f2d78b62170e6a873)'
@@ -196,6 +212,14 @@
 **박동찬(Park DongChan)** `ParkDongChan`
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
+- Reviewed '[Median](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/bc5160b5f14e22e265efcf81868c8b2f8c334fae)', improved the result value and user interface and fixed the errors in allocation and sorting process.
+- Reviewed '[LinearSearch](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1ac1869485b15424ff66cf992cd1cb3e112cd587)', fixed allocation errors in array and made the output form clear.
+- Reviewed '[Binarys](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/db1b6af2f9d826ae0d79b91e024746143182a53a)', made the user interface better and split the BinarySearch from the main function to make the code easy.
+- Reviewed '[Recursive_traversals](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/94dc5e3f923dd5f1794ec6caeb1ab6473aa094e4)' and edit the return type of the functions.
+- Created '[TreeSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/af261eb01abde07f775aa9b2c58346bb5d40dd72)'.c file in sorting folder.
+- Created '[Dijkstra_example](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/c759a981cc57af957dc09998733999403531f2cc)'.c file in data_structures\graphs folder.
+- Created '[GCD_BruteForce](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/5a87d268b0bed6ed5b277753e6f9fb6fe39cc627)'.c file in misc folder.
+- Created '[GCD_BruteForce+](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/ea639b47c7395d4db0f9d4bc95430c5a5c2d8fa8)'.c file in misc folder.
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Write peek function in queue.c '[Update queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/70a36046131dbd1e7672778a2f6899fd15021671)'
@@ -220,6 +244,14 @@
 - Progress of this Project '[Progress of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/2)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
+- Reviewed '[BFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d7b8af2a0c6f7f0f64abd5a647894d313f506a77)' and invert the code from C++ version to C version.
+- Reviewed '[DFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/707d5bb9ea628275f362095c99b669c6d388c3d7)' and invert the code from C++ version to C version.
+- Created '[AVL Tree](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/56111c58451432cd5e2a8545c5d650280ac96eaa)'.c file in data_structures\binary_trees folder.
+- Created '[Merge two balanced BST](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/27c4c508aa23e58479f2ac6c9883e346bc704995)'.c file in data_structures\binary_trees folder.
+- Created '[SplayTree_Search](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/56747f2746f9c8585052bd8027fc5a68659abac5)'.c file in data_structures\binary_trees folder.
+- Created '[SplayTree_Insert](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8eac0ad0ac2d80614cd04a5d91997772de19fc88)'.c file in data_structures\binary_trees folder.
+- Created '[Diameter of BST](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/6ade72bcc3abe5d4508e89992a83370a8dedb46b)'.c file in data_structures\binary_trees folder.
+- Created '[Diameter of BST_efficient](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/214489e02bbbc175e04b7f22fe3feb77448402aa)'.c file in data_structures\binary_trees folder. 
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Write Left-leaning red black tree. '[Create Left-leaning red black tree](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/15d8c2a05574fc49b91521f48abaacb6d02f261a)'
@@ -244,5 +276,10 @@
 - Create HuffmanCoding '[HuffmanCoding](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/53a59987bbad8e86546896f35b6838d5f2fea2b4)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
+- Created '[Length_List](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/14c86482b9dee93c767e5d04aa58e3a44e14f5bc)'.c file in data_structures\linked_list folder.
+- Created '[ReverseSearch_List](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/87349577e675a023db4dd33f248b39855e7470e4)'.c file in data_structures\linked_list folder.
+- Created '[FindMiddle_List](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e744f093177ef170b26d407f420cbee9402949c2)'.c file in data_structures\linked_list folder.
+- Created '[Reversing_List](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/5199a02cdc3a9b8d26f49c2bcf061175c0e11386)'.c file in data_structures\linked_list folder.
+- Created '[Reversing_Stack](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/32bf741265391c1308c45b2afd64e8522db2e18f)'.c file in data_structures\stack folder.
 
 **이지우(Lee Jiwoo)** `LJW25`
