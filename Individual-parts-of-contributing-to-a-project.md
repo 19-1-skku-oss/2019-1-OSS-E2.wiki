@@ -1,5 +1,24 @@
 ## Each person's works
  **박동찬(Park DongChan)** `ParkDongChan`
+- Created '[DynamicStack](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d47cdcb7c26fcb31baa5e5db83ed71e2a516d07d)'
+- Created '[DynamicQueue](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/590f61590d96e2d5c25251f4fe97d851897c0b6c)'
+- Created '[UnderstandingHashTable](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8aa3b44a54b156265dd52560cae2c64a16f25ac4)'
+- Created '[PancakeSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/31f5ca112e04fd6cb18ea58a5f45569411e2ca05)'
+- Created '[MergeSortforLinkedLists](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/507d06300b7e73812f7f6a1dbc9f4236cf3944f7)'
+- Created '[BFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1419c708e9c46982b6aebef1344f98f8f1650ea5)'
+- Created '[DFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/215f96f7b80578e82310e0b1352670504a4f03c3)'
+- Created '[MIT LICENSE](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8c54b1f89a843fbdeee4c92e84441b2de8d6180a)'
+- Created '[UnionFind](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1e82d5a33f72303e9af5fe0a64e77abb8d153be1)'
+- Created '[Boruvka's Algorithm](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/2aec4c25f3709372a4cef8d7e237127b4bf50217)'
+- Created '[Rabin-Karp Algorithm](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/95fa9de0a435c9a1c06b83469b82def0a656f055)'
+- Created '[FiniteAutomata](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8969e9507fa009036e8db4d0f48c805fd91d6c1f)'
+- Created '[Floyd-Warshall](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/acff132c018c66d411afd77dcb475f38e7bcf38e)'
+- Created '[HamiltonianCycle](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/437b143082d0a906b7de188017f6aab7d2cec56e)'
+- Created '[HuffmanCoding](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/53a59987bbad8e86546896f35b6838d5f2fea2b4)'
+- Updated '[NtoM](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/eafba7ffdb8253278aedf3835e7803ecfd86732d)'
+- Updated '[hello_world](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e6f8624a9851c6b6ee674ed73bd8537912af5a92)'
+- Updated '[binary_insertion_sort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/86d862680235f9074fe986ee22faf87c66641ec4)'
+- Updated '[Binary_Search](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/67348f1a780aeefa36d33bd9accd433c33d07547)'
 
  **이정우(Lee Jeongwoo)** `jeongwoo25`
 - Created '[QuickSort_DoubleLinkedList](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/9ea659803122379f8f043217c442fe9afc502b88)'
