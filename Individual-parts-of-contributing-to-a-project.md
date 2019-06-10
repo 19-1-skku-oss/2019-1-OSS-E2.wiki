@@ -59,19 +59,19 @@
 - Updated '[DFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/707d5bb9ea628275f362095c99b669c6d388c3d7)'
 
  **이지우(Lee Jiwoo)** `LJW25`
-- Create '[NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1431ce4963ee100c00291abd4f057b8df05c982b)'
-- Create '[Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1c90dbda7dc88abb7e2e1d54a5bbfca9d20bc75d)'
-- Create '[Circular_List.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/04287acac5f9c3c1f6214ebfa63ceac12885d4a7)'
-- Create '[Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cafa31e89d4cbf7205d558c6cd5038e7762bce9c)' 
-- Create '[baseGraph.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/132cc53533f6506c07ce9348f3dc829b6f00a293)' 
-- Create '[Threaded_binary_tree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cb52592f2fab0cdaf11b60bfdee45da0717cfb5a)'
-- Create '[Left-leaning red black tree](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/15d8c2a05574fc49b91521f48abaacb6d02f261a)'
-- Create '[Max_Min.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/91a7a391b0b6c42f10f79c0d261255eb57f5c0f2)'
-- Create '[Hemisphere.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/72dd1249acb75e89726aabcdc9b1fb8bdc0b2218)'
-- Create '[Wildcard.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7d6368019cd65e2bdf921daadb6cffd41bce09a3)'
-- Update '[DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0c6d0a9db2212a9efb90a071bb72ca7223edb764)'
-- Update '[DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/04dbe36300743b43ad52695308a11076b42a8f75)'
-- Update '[queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0dad15dc72e09ad9960dfd1ea980d49d48741836)'
+- Created '[NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1431ce4963ee100c00291abd4f057b8df05c982b)'
+- Created '[Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1c90dbda7dc88abb7e2e1d54a5bbfca9d20bc75d)'
+- Created '[Circular_List.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/04287acac5f9c3c1f6214ebfa63ceac12885d4a7)'
+- Created '[Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cafa31e89d4cbf7205d558c6cd5038e7762bce9c)' 
+- Created '[baseGraph.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/132cc53533f6506c07ce9348f3dc829b6f00a293)' 
+- Created '[Threaded_binary_tree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cb52592f2fab0cdaf11b60bfdee45da0717cfb5a)'
+- Created '[Left-leaning red black tree](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/15d8c2a05574fc49b91521f48abaacb6d02f261a)'
+- Created '[Max_Min.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/91a7a391b0b6c42f10f79c0d261255eb57f5c0f2)'
+- Created '[Hemisphere.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/72dd1249acb75e89726aabcdc9b1fb8bdc0b2218)'
+- Created '[Wildcard.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7d6368019cd65e2bdf921daadb6cffd41bce09a3)'
+- Updated '[DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0c6d0a9db2212a9efb90a071bb72ca7223edb764)'
+- Updated '[DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/04dbe36300743b43ad52695308a11076b42a8f75)'
+- Updated '[queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0dad15dc72e09ad9960dfd1ea980d49d48741836)'
 
 
  **조민규(Jo Mingyu)** `redjo99`
