@@ -1,39 +1,25 @@
 ## 2019, May 7 ~ May 27
 ### 2019, May 7
+**박동찬(Park DongChan)** `ParkDongChan`
+- Set theme jekyll-theme-cayman [Set theme](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/ee02df6f3616dc49a1d5ccbf4e62e613a810e097)
+- Write README to overview this project '[Write README](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d62daad3faf57b1d6e0a1f5b6d2ffa3a17ed86c3)'
+
 **조민규(Jo Mingyu)** `redjo99`
 - Found project named "TheAlgorithms/Java"
 - Helped select project to fork "TheAlgorithms"
 - Wrote some parts of readme of whole project
 
-**박동찬(Park DongChan)** `ParkDongChan`
-- Set theme jekyll-theme-cayman [Set theme](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/ee02df6f3616dc49a1d5ccbf4e62e613a810e097)
-- Write README to overview this project '[Write README](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d62daad3faf57b1d6e0a1f5b6d2ffa3a17ed86c3)'
-
-**이정우(Lee Jeongwoo)** `jeongwoo25`
-
-**이지우(Lee Jiwoo)** `LJW25`
-
 ### 2019, May 14
 **조민규(Jo Mingyu)** `redjo99`
 - Wrote Wiki page with contributors' information and project source
 
-**박동찬(Park DongChan)** `ParkDongChan`
-
-**이정우(Lee Jeongwoo)** `jeongwoo25`
-
-**이지우(Lee Jiwoo)** `LJW25`
-
 ### 2019, May 21
+**박동찬(Park DongChan)** `ParkDongChan`
+- Select the project and utilize the project "TheAlgorithms/C" '[Utilize the project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7db4233cdb70ee4091971110f7c476c23fffd1b6)'
+
 **조민규(Jo Mingyu)** `redjo99`
 - Found some parts we can contribute (exercism folder, ProjectEuler folder, sorting folder, searching folder)
 - Started writing Gomoku('오목' in Korean) program for exercism
-
-**박동찬(Park DongChan)** `ParkDongChan`
-- Utilize the project "TheAlgorithms/C" '[Utilize the project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7db4233cdb70ee4091971110f7c476c23fffd1b6)'
-
-**이정우(Lee Jeongwoo)** `jeongwoo25`
-
-**이지우(Lee Jiwoo)** `LJW25`
 
 ### 2019, May 27
 **조민규(Jo Mingyu)** `redjo99`
@@ -41,18 +27,10 @@
 - Wrote radix sorting program and added directly to master branch
 - Made a problem when push in Git Bash
 
-**박동찬(Park DongChan)** `ParkDongChan`
-
-**이정우(Lee Jeongwoo)** `jeongwoo25`
-
-**이지우(Lee Jiwoo)** `LJW25`
-
 ## 2019, May 28 ~ June 3
 ### 2019, May 28
 **조민규(Jo Mingyu)** `redjo99`
 - Re-uploaded radix sorting code using master branch, but not using Git Bash '[radix sorting 1.0.1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/73975b1eda5d56031be69deccabcd840e48ec858)'
-
-**박동찬(Park DongChan)** `ParkDongChan`
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 - Reviewed '[BubbleSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/967c8560e7606946ce390a29e10c7ff2fa2f24bc)', improved the efficiency and fixed the errors.
@@ -69,13 +47,15 @@
 ### 2019, May 30
 **조민규(Jo Mingyu)** `redjo99`
 - Updated radix sorting code to a 1.0.3 version
-- Solved ArrayIndexOutOfBounds problem by changing some values in for statement
+- Solved ArrayIndexOutOfBounds problem by changing some values in for statement.
+
 **이지우(Lee Jiwoo)** `LJW25`
 - Write code which convert number N base to M base. '[Create NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1431ce4963ee100c00291abd4f057b8df05c982b)'
 
 ### 2019, May 31
 **이정우(LEE Jeongwoo)** 'jeongwoo25'
 - Reviewed '[SelectionSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/84017314a23e82b9ef00d8aa3e2eee8386761e36)', improved the readability, the efficiency, and fixed the allocation error.
+
 **이지우(Lee Jiwoo)** `LJW25`
 - Add main code in NtoM.c '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/41d89afdfa78b4ee51229c1a33a317ac6c475371)'
 
@@ -93,10 +73,6 @@
 - Write basic double linked list code. '[Create Double_list.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1c90dbda7dc88abb7e2e1d54a5bbfca9d20bc75d)'
 
 ### 2019, June 4
-**조민규(Jo Mingyu)** `redjo99`
-- Created bulls_and_cows('숫자야구' in Koran) codes '[bulls_and_cows 1.0.0](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/850531484538d4fa4a395a66f51baa02c0510719)'
-- Updated bulls_and_cows two times by changing function return type, changing initial variable value, respectively.
-- Created readme file in each project files for the first visitors
 **박동찬(Park DongChan)** `ParkDongChan`
 - Create DynamicQueue.c '[Create DynamicQueue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/f6cc99bf4e951aea4e6fb9f4c66256a23dab14b6)'
 - Update hash.c '[Update hash.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7460aef89ecae7ce9eddddbc763aca02b861cd30)'
@@ -107,6 +83,11 @@
 - Update binary_insertion_sort.c '[Update binary_insertion_sort.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/86d862680235f9074fe986ee22faf87c66641ec4)'
 - Create MergeSortforLinkedLists.c '[Create MergeSortforLinkedLists.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/b87a4a29b4b16865e9a68a9d9d9a04a7913262ab)'
 - Update MergeSortforLinkedLists.c '[Update MergeSortforLinkedLists.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/507d06300b7e73812f7f6a1dbc9f4236cf3944f7)'
+
+**조민규(Jo Mingyu)** `redjo99`
+- Created bulls_and_cows('숫자야구' in Koran) codes '[bulls_and_cows 1.0.0](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/850531484538d4fa4a395a66f51baa02c0510719)'
+- Updated bulls_and_cows two times by changing function return type, changing initial variable value, respectively.
+- Created readme file in each project files for the first visitors
 
 **이정우(Lee Jeongwoo)** 'jeongwoo25'
 - Reviewed '[QuickSort_DoubleLinkedList](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/82c77fd011fe68ecc0f9f1cb4d0827ab11d574ae)' and edit the code from C++ version to C version.
@@ -120,14 +101,14 @@
 - Improve readability of Circular_list.c. '[Update Circular_List.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/5f952430cb823b208699359278981af38e5cd45a)'
 
 ### 2019, June 5
-**조민규(Jo Mingyu)** `redjo99`
-- Created 1st solution for Problem 7 in ProjectEuler '[Problem7_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/11889fb901c6d0406425c916491afdd182a95440)'
-- Created 1st solution for Problem 6 in ProjectEuler '[Problem6_soultion1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/69b7c366dbcefb9c3457657133efa4aaaa438dea)'
-
 **박동찬(Park DongChan)** `ParkDongChan`
 - Update Binary_Search.c '[Update Binary_Search.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/67348f1a780aeefa36d33bd9accd433c33d07547)'
 - Create BFS.c '[Create BFS.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1419c708e9c46982b6aebef1344f98f8f1650ea5)'
 - Create DFS.c '[Create DFS.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/215f96f7b80578e82310e0b1352670504a4f03c3)'
+
+**조민규(Jo Mingyu)** `redjo99`
+- Created 1st solution for Problem 7 in ProjectEuler '[Problem7_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/11889fb901c6d0406425c916491afdd182a95440)'
+- Created 1st solution for Problem 6 in ProjectEuler '[Problem6_soultion1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/69b7c366dbcefb9c3457657133efa4aaaa438dea)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 - Reviewed '[MergeSort](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e738706894a9fa358cd21f77b78954b425fc9f65)' and improved the user interface and code readability.
@@ -141,15 +122,14 @@
 - Write add node code for graph. '[Update baseGraph.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/22e92aa12e7264e90387bd0747405793652817ce)'  
 - Add NtoM and baseGraph in index of main README.md.
 
-
 ### 2019, June 6
-**조민규(Jo Mingyu)** `redjo99`
-- Created 2nd solution for Problem 5 in ProjectEuler '[Problem5_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/c8474bf6a17e510fe9f4fdfa43523fb3384ab82f)'
-
 **박동찬(Park DongChan)** `ParkDongChan`
 - Create LICENSE '[Create LICENSE](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8c54b1f89a843fbdeee4c92e84441b2de8d6180a)'
 - Create UnionFind.c '[Create UnionFind.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/1e82d5a33f72303e9af5fe0a64e77abb8d153be1)'
 - Pull-request to original Open Source Algorithms/c '[Pull-request on Algorithms/c](https://github.com/TheAlgorithms/C/pull/232)'
+
+**조민규(Jo Mingyu)** `redjo99`
+- Created 2nd solution for Problem 5 in ProjectEuler '[Problem5_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/c8474bf6a17e510fe9f4fdfa43523fb3384ab82f)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 - Reviewed '[Variance](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/70a691f2d9ea5b64ce98c361256818315df1a19a)', fixed some errors in swap process and improved the user interface.
@@ -165,24 +145,18 @@
 - Update index of README.md in data structure folder.
 
 ### 2019, June 7
-**조민규(Jo Mingyu)** `redjo99`
-- Created 1st solution for problem 4 in ProjectEuler '[Problem4_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/36d43f7a073fe1fbf998ec81de4f1cdc0c6ac997)'
-
 **박동찬(Park DongChan)** `ParkDongChan`
 - check the README and revise it '[check the README and revise it](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/ddf9f61d3a44496d3b8e03cd362f3a6909b8cda0)'
 - Create Boruvka'sAlgorithm '[Create Boruvka'sAlgorithm](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/2aec4c25f3709372a4cef8d7e237127b4bf50217)'
 
-**이정우(Lee Jeongwoo)** `jeongwoo25`
+**조민규(Jo Mingyu)** `redjo99`
+- Created 1st solution for problem 4 in ProjectEuler '[Problem4_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/36d43f7a073fe1fbf998ec81de4f1cdc0c6ac997)'
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Add some condition to prevent error. '[Update NtoM.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cb55f1e7616d0e9376e19494fa86079981f7f726)'  
 - Improve readability in Find_height.c. '[Update Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0d0c505d05861c8de0b45df6732884cf63e37c33)'
 
 ### 2019, June 8
-**조민규(Jo Mingyu)** `redjo99`
-- Created 2nd solution for Problem7 in ProjectEuler '[Problem7_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0edad8cbea6d1a425b133f16b284cc7ae393a391)'
-- Created 1st solution for Problem5 in ProjectEuler '[Problem5_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/21206bff924304352902fc5ac54a30c82bd1abcc)'
-
 **박동찬(Park DongChan)** `ParkDongChan`
 - Create README.md '[Create README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/7e75ed616296eb6a704ac5d297023bb47d97b896)'
 - Delete decimal_to_binary.c '[Delete decimal_to_binary.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/94808cdf557bd017aeaea3739da08c0a78933f33)'
@@ -190,7 +164,9 @@
 - Create README.md '[Create README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/9837973305559012d803440f36fd93d0bcb826c5)'
 - Create README.md '[Create README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/3bfd57d48cb2fde6336064e2e1ddf7d5001367f8)'
 
-**이정우(Lee Jeongwoo)** `jeongwoo25`
+**조민규(Jo Mingyu)** `redjo99`
+- Created 2nd solution for Problem7 in ProjectEuler '[Problem7_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0edad8cbea6d1a425b133f16b284cc7ae393a391)'
+- Created 1st solution for Problem5 in ProjectEuler '[Problem5_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/21206bff924304352902fc5ac54a30c82bd1abcc)'
 
 **이지우(Lee Jiwoo)** `LJW25`
 - Write threaded binary tree code. '[Create Threaded_binary_tree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/cb52592f2fab0cdaf11b60bfdee45da0717cfb5a)'  
@@ -199,7 +175,6 @@
 - Add stdlib.h in DynamicStack.c '[Update DynamicStack.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/04dbe36300743b43ad52695308a11076b42a8f75)'
 - Write isEmpty function in queue.c '[Update queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0dad15dc72e09ad9960dfd1ea980d49d48741836)'
 - Edit some part of code in Find_height.c to prevent error. '[Update Find_height.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d0b7fb71336744a710e0d8ee9ec586de1b0fb70f)'
-
 
 ### 2019, June 9
 **조민규(Jo Mingyu)** `redjo99`
@@ -210,8 +185,6 @@
 - Changed return type of primesLessThanN
 - Completed multiplyPrimes algorithms
 - Added lastCalculation function
-
-**박동찬(Park DongChan)** `ParkDongChan`
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 - Reviewed '[Median](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/bc5160b5f14e22e265efcf81868c8b2f8c334fae)', improved the result value and user interface and fixed the errors in allocation and sorting process.
@@ -227,6 +200,10 @@
 - Write peek function in queue.c '[Update queue.c](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/70a36046131dbd1e7672778a2f6899fd15021671)'
 
 ### 2019, June 10
+**박동찬(Park DongChan)** `ParkDongChan`
+- Overview of this Project '[Overview of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/3)'
+- Progress of this Project '[Progress of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/2)'
+
 **조민규(Jo Mingyu)** `redjo99`
 - Updated 1st solution for Problem 7 in ProjectEuler
 - Since I made mistake of applying solution for problem 5, I got back that code
@@ -240,10 +217,6 @@
 - Updated 1st solution for Problem4 in ProjectEuler
 - Changed return type of findPalindromicNum function
 - Completed main algorithms
-
-**박동찬(Park DongChan)** `ParkDongChan`
-- Overview of this Project '[Overview of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/3)'
-- Progress of this Project '[Progress of this Project](https://github.com/19-1-skku-oss/2019-1-OSS-E2/projects/2)'
 
 **이정우(Lee Jeongwoo)** `jeongwoo25`
 - Reviewed '[BFS](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/d7b8af2a0c6f7f0f64abd5a647894d313f506a77)' and invert the code from C++ version to C version.
@@ -265,9 +238,6 @@
 - Add data file for Wildcard.c code. '[Create data.txt](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/0c89f8a7e8194463932b077a83ad6bb53eb70505)'
 
 ### 2019, June 11
-**조민규(Jo Mingyu)** `redjo99`
-- Created 2nd solution for Problem 4 in ProjectEuler '[Problem4_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e820bbead8034c396d2626b473e1d1a22583d3aa)'
-
 **박동찬(Park DongChan)** `ParkDongChan`
 - Create Rabin-Karp Algorithm '[Create Rabin-Karp Algorithm](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/95fa9de0a435c9a1c06b83469b82def0a656f055)'
 - Create FiniteAutomata '[Create FiniteAutomata](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/8969e9507fa009036e8db4d0f48c805fd91d6c1f)'
@@ -284,4 +254,5 @@
 - Created '[Reversing_List](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/5199a02cdc3a9b8d26f49c2bcf061175c0e11386)'.c file in data_structures\linked_list folder.
 - Created '[Reversing_Stack](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/32bf741265391c1308c45b2afd64e8522db2e18f)'.c file in data_structures\stack folder.
 
-**이지우(Lee Jiwoo)** `LJW25`
+**조민규(Jo Mingyu)** `redjo99`
+- Created 2nd solution for Problem 4 in ProjectEuler '[Problem4_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e820bbead8034c396d2626b473e1d1a22583d3aa)'
