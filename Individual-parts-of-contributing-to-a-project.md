@@ -24,6 +24,7 @@
 - created [FindMiddle_List](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/e744f093177ef170b26d407f420cbee9402949c2)
 - created [Reversing_List](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/5199a02cdc3a9b8d26f49c2bcf061175c0e11386)
 - created [Reversing_Stack](https://github.com/19-1-skku-oss/2019-1-OSS-E2/commit/32bf741265391c1308c45b2afd64e8522db2e18f)
+
  **이지우(Lee Jiwoo)** `LJW25`
 
  **조민규(Jo Mingyu)** `redjo99`
