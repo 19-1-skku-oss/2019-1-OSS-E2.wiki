@@ -67,7 +67,6 @@
 - Created '[TimeFactor.java](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/exercism/Gomoku/TimeFactor.java)'
 - Created '[Victoire.java](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/exercism/Gomoku/Victoire.java)'
 - Created '[bulls_and_cows](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/exercism/bulls-and-cows/bulls_and_cows.c)'
-
 - Created '[Problem04_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/project_euler/Problem%2004/Problem04_solution1.c)'
 - Created '[Problem04_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/project_euler/Problem%2004/Problem04_solution2.c)'
 - Created '[Problem05_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/project_euler/Problem%2005/Problem05_solution1.c)'
@@ -75,6 +74,5 @@
 - Created '[Problem06_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/project_euler/Problem%2006/Problem06_solution1.c)'
 - Created '[Problem07_solution1](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/project_euler/Problem07/Problem07_solution1.c)'
 - Created '[Problem07_solution2](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/project_euler/Problem07/Problem07_solution2.c)'
-
 - Created '[radix](https://github.com/19-1-skku-oss/2019-1-OSS-E2/blob/master/sorting/radix.c)'
 
